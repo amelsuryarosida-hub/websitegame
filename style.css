@@ -1,0 +1,52 @@
+body {
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+
+}
+
+button {
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:#ff4e8a;
+    color:white;
+    font-size:18px;
+
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 80px;
+    margin: 20px;
+    padding: 15px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    line-height: 0.8;
+
+}
+
+h2 {color: white;
+    text-align: center;
+    font-size: 30px;
+    margin: 20px;
+    padding: 15px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1;
+
+}
+
+h3 {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    margin: 20px;
+    padding: 15px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
